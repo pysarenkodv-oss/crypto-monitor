@@ -1,9 +1,6 @@
 {
   "offset": 376258881,
   "sent": [
-    "BTC_UP|1795334400000|59300.0|above",
-    "LINK_UP|1795334400000|8.5|above",
-    "ETH_UP|1795334400000|1655.0|above",
     "ZEC_UP|1795334400000|765.0|above",
     "BTC_UP|1795338000000|59300.0|above",
     "LINK_UP|1795338000000|8.5|above",
@@ -300,8 +297,11 @@
     "XRP_DOWN|1795946400000|0.948|below",
     "BTC_DOWN|1795950000000|60800.0|below",
     "LINK_DOWN|1795950000000|9.38|below",
-    "XRP_DOWN|1795950000000|0.948|below"
+    "XRP_DOWN|1795950000000|0.948|below",
+    "BTC_DOWN|1795953600000|60800.0|below",
+    "LINK_DOWN|1795953600000|9.38|below",
+    "XRP_DOWN|1795953600000|0.948|below"
   ],
-  "last_scan": 1795956105.105567,
+  "last_scan": 1795960094.2758255,
   "initialized": true
 }
